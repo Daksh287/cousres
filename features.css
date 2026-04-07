@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(182, 219, 219);
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: #fff;
+    background-color:;
+    color: rgb(22, 20, 17);
+    margin: 10px;
+    padding: 10px;
+
+}
+header h1{
+    text-align: center;
+    color: burlywood;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    font-style: oblique;
+
+}
+header p{
+    font-style: italic;
+    font-weight: bold;
+
+}
+header ul li{
+    font-style: italic;
+    font-weight: bold;
+}
+.features{
+    /* background-color: rgb(149, 78, 216); */
+    margin: 0px;
+    padding: 10px;
+    font-style: italic;
+    font-weight: bold;
+}
+.feature-container{
+    background-color: #fff;
+    margin: 0px;
+    padding: 10px;
+}
+.features-box h4{
+    text-align: center;
+}
+footer{
+    background-color: rgb(19, 17, 15);
+    text-align: center;
+    padding: 10px;
+    color: rgb(243, 238, 238);
+}
